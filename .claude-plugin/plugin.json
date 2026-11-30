@@ -1,0 +1,10 @@
+{
+  "name": "prompt-master",
+  "version": "0.1.0",
+  "description": "One click rewrites your rough draft in the prompt box into a sharper prompt before you send it",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "xavisaez13-bit"
+  }
+}
