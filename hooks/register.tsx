@@ -3,8 +3,8 @@ import type { Register, EngineInterface } from 'claude-code'
 
 import type { PmStatus } from '../types'
 
-const status = atom({ plugin: 'prompt-master', key: 'status' } as const, 'idle' as PmStatus)
-const original = atom({ plugin: 'prompt-master', key: 'original' } as const, null as string | null)
+const status = atom({ plugin: 'prompt-master-xs', key: 'status' } as const, 'idle' as PmStatus)
+const original = atom({ plugin: 'prompt-master-xs', key: 'original' } as const, null as string | null)
 
 const SYSTEM = `You are Prompt Master. Rewrite the user's rough draft into a clear, high quality prompt for Claude.
 

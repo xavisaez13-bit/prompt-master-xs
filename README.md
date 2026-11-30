@@ -15,7 +15,7 @@ The rewrite keeps your intent, names, numbers and language, adds goal, context, 
 At the prompt of a terminal session:
 
 ```
-/plugin install prompt-master --marketplace xavisaez13-bit/prompt-master
+/plugin install prompt-master-xs --marketplace xavisaez13-bit/prompt-master-xs
 ```
 
 Answer `y` to add the marketplace, then pick a scope (user scope loads it in every session).
@@ -23,10 +23,10 @@ Answer `y` to add the marketplace, then pick a scope (user scope loads it in eve
 From a shell:
 
 ```bash
-claude plugin install prompt-master --marketplace xavisaez13-bit/prompt-master
+claude plugin install prompt-master-xs --marketplace xavisaez13-bit/prompt-master-xs
 ```
 
-In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `xavisaez13-bit/prompt-master`, then Add plugin.
+In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `xavisaez13-bit/prompt-master-xs`, then Add plugin.
 
 If the repository is private, installing needs a git credential for github.com on that machine (an SSH key, or `gh auth login` then `gh auth setup-git`).
 

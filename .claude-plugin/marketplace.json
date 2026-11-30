@@ -1,5 +1,5 @@
 {
-  "name": "prompt-master",
+  "name": "prompt-master-xs",
   "owner": { "name": "xavisaez13-bit" },
-  "plugins": [{ "name": "prompt-master", "source": "./" }]
+  "plugins": [{ "name": "prompt-master-xs", "source": "./" }]
 }
